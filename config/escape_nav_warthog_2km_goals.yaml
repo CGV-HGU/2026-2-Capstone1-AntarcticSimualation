@@ -1,0 +1,9 @@
+goals:
+  - id: 1
+    name: Warthog_2km_East
+    description: Start-relative 2 km eastbound target on the streamed 50 km terrain
+    x_m: 2000.0
+    y_m: 0.0
+    z_m: 0.0
+    yaw_deg: 0.0
+    tolerance_m: 2.0

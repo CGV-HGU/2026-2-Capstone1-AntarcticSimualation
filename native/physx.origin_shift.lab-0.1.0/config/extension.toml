@@ -1,0 +1,15 @@
+[package]
+version = "0.1.0"
+category = "Physics"
+title = "OmniARS PhysX Origin Shift"
+description = "Native paused PhysX origin shifting for OmniARS tile streaming."
+writeTarget.kit = true
+
+[dependencies]
+"omni.physics.physx" = {}
+"omni.physics.stageupdate" = {}
+"omni.usd" = {}
+
+[[native.plugin]]
+path = "bin/*.plugin"
+recursive = false

@@ -1,0 +1,9 @@
+goals:
+  - id: 1
+    name: Warthog_Test_Forward
+    description: Start-relative short driving target for ESCAPE-Nav integration only
+    x_m: 3.0
+    y_m: 0.5
+    z_m: 0.0
+    yaw_deg: 0.0
+    tolerance_m: 0.35

@@ -1,0 +1,16 @@
+assets/
+
+# Generated terrain tiles are local simulation data, not source history.
+tile_stream_*/
+
+# Generated local runtime data.
+outputs/
+rviz_overlay_ws/build/
+rviz_overlay_ws/install/
+rviz_overlay_ws/log/
+**/__pycache__/
+*.py[cod]
+.vscode/
+
+# Local source imagery and terrain references duplicated under assets/.
+극지연구소데이터/

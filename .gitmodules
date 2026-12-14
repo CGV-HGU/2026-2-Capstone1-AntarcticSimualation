@@ -1,0 +1,7 @@
+[submodule "external/go2_ws_antarctica"]
+	path = external/go2_ws_antarctica
+	url = https://github.com/CGV-HGU/go2_ws.git
+	branch = antarctica
+[submodule "external/unitree_rl_mjlab"]
+	path = external/unitree_rl_mjlab
+	url = https://github.com/unitreerobotics/unitree_rl_mjlab.git
